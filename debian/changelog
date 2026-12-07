@@ -10,6 +10,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     07057c0239eb23544bb28912d52d5,https://github.com/FreeRDP/FreeRDP/com
     mit/917af580dccb06d83e2985f336e1a331f57ef159,https://github.com/Free
     RDP/FreeRDP/commit/eaae0a38175a434e7276027833828050c2c19e28
+  * fix(cve): CVE-2026-67293 (critical) - [crypto,tls] restrict
+    subdomain depth in case of wildcards   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/af7f2280fcad0cacfa3a3f5ee5
+    fcb05f33ab175b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
