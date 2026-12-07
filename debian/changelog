@@ -18,6 +18,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     hardening against embedded \0   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/b7db8d222cba2e57ff2a61f571
     e66f3093e059e8
+  * fix(cve): CVE-2026-64621 (critical) - [client,common] fix double
+    free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7696267929ae8ba045c1bbe275
+    b3915653828313
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
