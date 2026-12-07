@@ -22,6 +22,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     free   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/7696267929ae8ba045c1bbe275
     b3915653828313
+  * fix(cve): CVE-2026-121952 (critical) - [core,activation] add a check
+    for settings consistency   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/198d6854b34bb271bfb96b15fd
+    2303b825975642
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
