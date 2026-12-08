@@ -144,6 +144,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     4aa575d34ce9a3,https://github.com/FreeRDP/FreeRDP/commit/8fd7ac83b10
     c64fd9147d57b77cc49f951df2170,https://github.com/FreeRDP/FreeRDP/com
     mit/91172c8ab58d209a28fb99d9a2048ff1ed10b9bb
+  * fix(cve): CVE-2026-121963 (high) - [channels,rdpsnd] ignore PDU
+    response for closed channels.   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/185730d5d655ad4b1a90cb672b
+    2cc07d05c981b7,https://github.com/FreeRDP/FreeRDP/commit/d991c95b89c
+    344ebda395289a8b4d4fd8b11118b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
