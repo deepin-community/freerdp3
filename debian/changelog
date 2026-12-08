@@ -176,6 +176,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     on out of range values   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/2b26096f2c69009ee60e758963
     c48dfb906ea36a
+  * fix(cve): CVE-2026-85089 (high) - [core,info] write zero to info
+    data padding   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/056cede398d71c1f2540baebc2
+    6ec3327a249301
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
