@@ -202,6 +202,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     maxFps   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/aea87e96cd865977793d3bec77
     11e552e01f2925
+  * fix(cve): CVE-2026-137452 (high) - [winpr,stream] use
+    InterlockedDecrement   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fbfa2290390e659d5ffac9fcb3
+    0d5a95ba8b7130
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
