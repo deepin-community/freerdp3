@@ -190,6 +190,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/f1e1359116abca2350e2b27a58
     39400cdc793512,https://github.com/FreeRDP/FreeRDP/commit/018a261db7c
     75c2a2881eb377458744b0b8dfbc7
+  * fix(cve): CVE-2026-109257 (high) - [codec,nsc] unify planebuffer
+    free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b024f323a0a141c9180f00e27b
+    17679f242a966f.patch
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
