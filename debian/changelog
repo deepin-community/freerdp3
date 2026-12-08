@@ -3,6 +3,29 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-121392 (critical) - [crypto,tls] do not check
+    common name if there are DNS SAN   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/1a23b21c3715f5d2e49f667643
+    92c81702feceac,https://github.com/FreeRDP/FreeRDP/commit/350539ec9a7
+    07057c0239eb23544bb28912d52d5,https://github.com/FreeRDP/FreeRDP/com
+    mit/917af580dccb06d83e2985f336e1a331f57ef159,https://github.com/Free
+    RDP/FreeRDP/commit/eaae0a38175a434e7276027833828050c2c19e28
+  * fix(cve): CVE-2026-67293 (critical) - [crypto,tls] restrict
+    subdomain depth in case of wildcards   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/af7f2280fcad0cacfa3a3f5ee5
+    fcb05f33ab175b
+  * fix(cve): CVE-2026-66402 (critical) - [crypto,x509] improve
+    hardening against embedded \0   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b7db8d222cba2e57ff2a61f571
+    e66f3093e059e8
+  * fix(cve): CVE-2026-64621 (critical) - [client,common] fix double
+    free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7696267929ae8ba045c1bbe275
+    b3915653828313
+  * fix(cve): CVE-2026-121952 (critical) - [core,activation] add a check
+    for settings consistency   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/198d6854b34bb271bfb96b15fd
+    2303b825975642
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
