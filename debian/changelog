@@ -42,6 +42,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/70d05577a3a161e1fa2666ab7d
     adb01d14661e94
+  * fix(cve): CVE-2026-67296 (high) - [channels,rdpei] add
+    RDPINPUT_MAX_PDU_LENGTH   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/21417d6aca4a211b11418553a6
+    884b2d4723da9b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
