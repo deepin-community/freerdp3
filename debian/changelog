@@ -121,6 +121,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/4f7d3fe139763dc344423a2579
     92262725f7af3f,https://github.com/FreeRDP/FreeRDP/commit/b9cc0377514
     e27c480997015095104e952425005
+  * fix(cve): CVE-2026-121955 (high) - [emu,scard] wait for cancel
+    success   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/347a53f01313d36d4e6347b8e2
+    a7ff0191c8e6cc
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
