@@ -162,6 +162,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     counts after allocation   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/39279e0c891cba1aa4a3bd2e63
     39e91d15329a99
+  * fix(cve): CVE-2026-91946 (high) - [utils,stream] prefer
+    Stream_SafeZero when used on streams used for sending data
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0c97d82b7d102a66a2ffb07151
+    c75014e347a7ba
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
