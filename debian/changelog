@@ -94,6 +94,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/b679849b846980bb5e427efec2
     99ce38bfd1f69c,https://github.com/FreeRDP/FreeRDP/commit/c5b309524fc
     6963462d6adcc7c6d5cb19b63bd5b
+  * fix(cve): CVE-2026-109941 (high) - [core,gateway] unify BIO_read
+    error handling   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/93d7fe3056f719e8d7eeddfbca
+    03e5136ee7df9b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
