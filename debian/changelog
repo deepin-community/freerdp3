@@ -158,6 +158,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/8eb96f67ad72734c5fef3c9aa6
     fb29348593e20f,https://github.com/FreeRDP/FreeRDP/commit/3e8d5bf3315
     8226fdcf04aa2cc6d7ce4fd2c0031
+  * fix(cve): CVE-2026-67304 (high) - [utils,smartcard] update struct
+    counts after allocation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/39279e0c891cba1aa4a3bd2e63
+    39e91d15329a99
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
