@@ -185,6 +185,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/97f40b9e766af375f4e41ac6a3
     f4397d708d249c,https://github.com/FreeRDP/FreeRDP/commit/0cd45b70bb1
     fe6befd258ff64c46461947e99adb
+  * fix(cve): CVE-2026-137458 (high) - [channels,remdesk] harden server
+    side packet reading; fix length check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f1e1359116abca2350e2b27a58
+    39400cdc793512,https://github.com/FreeRDP/FreeRDP/commit/018a261db7c
+    75c2a2881eb377458744b0b8dfbc7
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
