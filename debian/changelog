@@ -63,6 +63,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     events before activation   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/f0c391ebaa5467e8b3d02f6d1b
     86d883a211cc3e
+  * fix(cve): CVE-2026-91950 (high) - [utils,rdpdr] force 64bit
+    arithmetic in rdpdr_dump_packet   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2b1dd55874b41cf4d9458ba03d
+    04a79b05721420
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
