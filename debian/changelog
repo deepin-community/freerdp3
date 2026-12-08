@@ -108,6 +108,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     a3a84d950c33ef,
     https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-369h-
     7h2p-4685
+  * fix(cve): CVE-2026-137077 (high) - [codec,h264] check reset
+    parameter bounds   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c9bdf192a9dcc1bdca065c784a
+    bb25775dcd4e09
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
