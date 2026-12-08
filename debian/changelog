@@ -59,6 +59,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     channel PDU   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/9983986c2bc1c312f915bf85c1
     08c084fce92301.patch
+  * fix(cve): CVE-2026-137457 (high) - [core,fastpath] discard input
+    events before activation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f0c391ebaa5467e8b3d02f6d1b
+    86d883a211cc3e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
