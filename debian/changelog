@@ -34,6 +34,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     index is within bounds   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/31622392c53e051bae7f1a7caa
     8abaf2a73c652a
+  * fix(cve): CVE-2026-110829 (high) - [channels] properly handle
+    CHANNEL_FLAG_LAST   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cc3e884ee871e2e6fb68aa318f
+    0b9f0659e62cc0
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
