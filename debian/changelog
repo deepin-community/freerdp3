@@ -180,6 +180,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     data padding   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/056cede398d71c1f2540baebc2
     6ec3327a249301
+  * fix(cve): CVE-2026-55192 (high) - [codec,h264] fix buffer bounds
+    checks & ensure decoded frame size matches expectations   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/97f40b9e766af375f4e41ac6a3
+    f4397d708d249c,https://github.com/FreeRDP/FreeRDP/commit/0cd45b70bb1
+    fe6befd258ff64c46461947e99adb
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
