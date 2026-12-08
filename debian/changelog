@@ -26,6 +26,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     for settings consistency   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/198d6854b34bb271bfb96b15fd
     2303b825975642
+  * fix(cve): CVE-2026-109242 (high) - [memory] prefer
+    winpr_aligned_calloc   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2e59cd87918f776dbacf791bd9
+    60582b8662c88b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
