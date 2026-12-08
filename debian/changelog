@@ -198,6 +198,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     RdpsndServerContext::client_formats   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/caf653c0ba1c75ec8f298d1baa
     59770102a5d14c
+  * fix(cve): CVE-2026-109246 (high) - [server,shadow] limit fps to
+    maxFps   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/aea87e96cd865977793d3bec77
+    11e552e01f2925
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
