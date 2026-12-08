@@ -153,6 +153,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     pdu DataLength against received stream   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/7d52db5d722bf7562464da9f55
     3d702efec3c74f.patch
+  * fix(cve): CVE-2026-114043 (high) - [winpr,utils] fix stride
+    calculations   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/8eb96f67ad72734c5fef3c9aa6
+    fb29348593e20f,https://github.com/FreeRDP/FreeRDP/commit/3e8d5bf3315
+    8226fdcf04aa2cc6d7ce4fd2c0031
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
