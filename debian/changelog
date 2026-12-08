@@ -125,6 +125,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     success   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/347a53f01313d36d4e6347b8e2
     a7ff0191c8e6cc
+  * fix(cve): CVE-2026-121959 (high) - [core,gateway] abort
+    websocket_read_data on EOF   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/575845ad5bca725baa135164e3
+    39199b2e2731d2
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
