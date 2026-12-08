@@ -83,6 +83,12 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     allocation size   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/bb10797ee9687b226af29684fb
     fb30c53dd73935
+  * fix(cve): CVE-2026-121412 (high) - [server,proxy] reset stream size
+    after use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/ed034d26bab220eeed711cab88
+    94f344285f3cd6,https://github.com/FreeRDP/FreeRDP/commit/0a97cd76cd4
+    6dd1b4fc7e06f51f66f51ec98f8db,https://github.com/FreeRDP/FreeRDP/com
+    mit/4437f976a34035d4ef25b73f98158c4cd509521e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
