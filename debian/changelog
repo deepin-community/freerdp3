@@ -98,6 +98,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     error handling   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/93d7fe3056f719e8d7eeddfbca
     03e5136ee7df9b
+  * fix(cve): CVE-2026-91963 (high) - [urbdrc] Fix completion framing
+    for transfer requests   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/78225a459b121bd8727b4dfeb6
+    2832d167c5afc9
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
