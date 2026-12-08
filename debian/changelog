@@ -206,6 +206,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     InterlockedDecrement   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/fbfa2290390e659d5ffac9fcb3
     0d5a95ba8b7130
+  * fix(cve): CVE-2026-137460 (high) - keep websocket context and
+    chunked state apart   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/503327388e765a5c339e816ba7
+    c1733cb9bf58e2
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
