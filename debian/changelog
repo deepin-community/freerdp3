@@ -138,6 +138,12 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/fe7d4fef17bcbaf9485af2c7ad
     ee8d2d61a29239,https://github.com/FreeRDP/FreeRDP/commit/212969ffadb
     e9f273b13798488d42d095e0dbf92
+  * fix(cve): CVE-2026-137456 (high) - [core,gdi] ensure coordinates do
+    not overflow   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/1aefeefe75a111b32c5160e979
+    4aa575d34ce9a3,https://github.com/FreeRDP/FreeRDP/commit/8fd7ac83b10
+    c64fd9147d57b77cc49f951df2170,https://github.com/FreeRDP/FreeRDP/com
+    mit/91172c8ab58d209a28fb99d9a2048ff1ed10b9bb
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
