@@ -55,6 +55,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/9f2da52c2341cc14a96ad12e69
     c5b83d0bcd8b5a,https://github.com/FreeRDP/FreeRDP/commit/02977f39612
     08f891f5443aea7d4b3d5cb47cbe1
+  * fix(cve): CVE-2026-121404 (high) - [core,server] discard 0 length
+    channel PDU   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9983986c2bc1c312f915bf85c1
+    08c084fce92301.patch
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
