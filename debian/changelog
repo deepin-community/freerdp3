@@ -67,6 +67,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     arithmetic in rdpdr_dump_packet   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/2b1dd55874b41cf4d9458ba03d
     04a79b05721420
+  * fix(cve): CVE-2026-121961 (high) - [server,proxy] lock drdynvc
+    tracker during data update   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0a97cd76cd46dd1b4fc7e06f51
+    f66f51ec98f8db
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
