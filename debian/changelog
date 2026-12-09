@@ -20,6 +20,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/c29324750e3cbcba8761f147b7
     a5235cc686930f
+  * fix(cve): CVE-2026-109940 (medium) - [winpr,ncrypt] fix
+    wprintKeyName buffer sizes   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/090f13677f0c1d59852317b450
+    9239949a10c0cf
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
