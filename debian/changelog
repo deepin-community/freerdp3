@@ -261,6 +261,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     large output buffer size   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/4a9e53df92315fa3ca872ac4df
     43b24ac721852d
+  * fix(cve): CVE-2026-121956 (high) - [winpr,sspi] ensure target_princ-
+    >realm is a copy   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c0d1584ea2cdc74c1f0e4e834c
+    7e13eb79da9249
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
