@@ -80,6 +80,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     read   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/2362eb9885a2ad6119911aaf53
     9e8bb773ad6f14.patch
+  * fix(cve): CVE-2026-111880 (high) - [winpr,sspi] fix
+    ntlm_computeMicValue input validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52ffa3ca8cbdabaef6d1224de7
+    7dd18b604fd1f3
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
