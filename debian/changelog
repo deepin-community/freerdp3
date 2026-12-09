@@ -223,6 +223,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     channelTracker_update tighten checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/acf605515c4eb3689fcbe60e83
     8d4ff01e328f58
+  * fix(cve): CVE-2026-145068 (high) - [codec,rfx] tighten input
+    rectangle checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fea1c1e9daa025fa2bbadb2fab
+    398899b897a9d6
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
