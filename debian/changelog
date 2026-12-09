@@ -1,3 +1,33 @@
+freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-121962 (high) - [core,transport] ensure remaining
+    capacity is large enough   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/1e437b63fb44d154f3fec830c8
+    a4f6991036c387
+  * fix(cve): CVE-2026-57156 (high) - [core,orders] fix inverted
+    overflow guard in update_read_delta_points   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/487f35daccb36a6224e530dcd8
+    fa60850825f823
+  * fix(cve): CVE-2026-114047 (high) - [server,proxy] add
+    TargetCertPolicy config option   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/76b51a6cc70577c5c52b20b636
+    b8f61b278f5558
+  * fix(cve): CVE-2026-110838 (high) - [core,input] only pass input
+    events when connected   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a7e799d17a55c2e4e7d25ec0dc
+    7b4cf187a9bbaf
+  * fix(cve): CVE-2026-55193 (high) - [core,gateway] rpc header max
+    fragment size checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a863ef1cf1cdabf9019280e565
+    8f806e73bb50e8,https://github.com/FreeRDP/FreeRDP/commit/e4d8b856aa4
+    d868c30ffbfa3ff430781197a0bfc
+  * fix(cve): CVE-2026-121950 (high) - [gdi,gfx] improve input
+    validation and return checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7e87f528f533e3c0f3d94fdb93
+    a2a8cf6f6b53f6
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 14:34:59 +0800
+
 freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
