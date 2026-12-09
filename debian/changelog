@@ -123,6 +123,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     RESPONSE_SIZE_LIMIT for chunked data   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/494721493799ec62bb3f8a02d8
     13c66b3f7a298c.patch
+  * fix(cve): CVE-2026-121964 (high) - [core,gateway] ensure remaining
+    capacity   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3505197c2986c0a699ed4b4762
+    6cfaeab4ebadd3
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
