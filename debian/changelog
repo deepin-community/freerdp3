@@ -16,6 +16,11 @@ freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
     events when connected   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a7e799d17a55c2e4e7d25ec0dc
     7b4cf187a9bbaf
+  * fix(cve): CVE-2026-55193 (high) - [core,gateway] rpc header max
+    fragment size checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a863ef1cf1cdabf9019280e565
+    8f806e73bb50e8,https://github.com/FreeRDP/FreeRDP/commit/e4d8b856aa4
+    d868c30ffbfa3ff430781197a0bfc
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 14:34:59 +0800
 
