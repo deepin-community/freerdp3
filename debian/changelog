@@ -32,6 +32,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     transmit buffers   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/fc1c8fee7f1d7d4fabd28a3b63
     6ab6a464a24eca
+  * fix(cve): CVE-2026-109945 (medium) - [emu,scard] sync handles
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fc22b88ded858775608a2bbf6c
+    2436bbd17756c4
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
