@@ -104,6 +104,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     list while parsing   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a41558a3da0d59da3787e792c0
     28e8953324e71a
+  * fix(cve): CVE-2026-121395 (high) - [codec,rfx] abort on
+    rfx_differential_decode out of range   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c8ee3c65bf82d9e0a0ded573b2
+    fbbb69c1b41dec
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
