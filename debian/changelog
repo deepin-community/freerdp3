@@ -273,6 +273,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     calculation for jpeg decompress   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/0ef6eb6ba3f90dc42cb7f4b879
     3e2d365261e4f0
+  * fix(cve): CVE-2026-137453 (high) - [core] remote credenital guard
+    disables sending credentials   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f75c71a1469cd22e85875588e5
+    f34b9b63f35c26
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
