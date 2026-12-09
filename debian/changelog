@@ -8,6 +8,10 @@ freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
     overflow guard in update_read_delta_points   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/487f35daccb36a6224e530dcd8
     fa60850825f823
+  * fix(cve): CVE-2026-114047 (high) - [server,proxy] add
+    TargetCertPolicy config option   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/76b51a6cc70577c5c52b20b636
+    b8f61b278f5558
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 14:34:59 +0800
 
