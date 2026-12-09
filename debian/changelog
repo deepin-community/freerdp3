@@ -7,6 +7,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     side format checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/b78fc0b138fe8f08a8b102e193
     ffb32986f4449a
+  * fix(cve): CVE-2026-145087 (medium) - [channels,rdpecam] fix locking
+    and streaming   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e3b7f7593d354a3f723d04e614
+    eecdd93f90fb69
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
