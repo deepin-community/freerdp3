@@ -21,6 +21,10 @@ freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/a863ef1cf1cdabf9019280e565
     8f806e73bb50e8,https://github.com/FreeRDP/FreeRDP/commit/e4d8b856aa4
     d868c30ffbfa3ff430781197a0bfc
+  * fix(cve): CVE-2026-121950 (high) - [gdi,gfx] improve input
+    validation and return checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7e87f528f533e3c0f3d94fdb93
+    a2a8cf6f6b53f6
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 14:34:59 +0800
 
