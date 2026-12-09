@@ -92,6 +92,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     instead of assert   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/597511b2430c43cef3725dacf5
     f7174eef217d4d
+  * fix(cve): CVE-2026-121386 (high) - [winpr,utils] fix jpeg error
+    handling   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e80210351f6092ca4ced67a2b1
+    d064b230605df9
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
