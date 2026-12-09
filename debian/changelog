@@ -210,6 +210,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     chunked state apart   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/503327388e765a5c339e816ba7
     c1733cb9bf58e2
+  * fix(cve): CVE-2026-67301 (high) - [core,message] fix PolygonSC and
+    PolygonCB async updates   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0bf57c721b28c50d698cd5ffe
+    bea46fe86f6507
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
