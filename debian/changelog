@@ -24,6 +24,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     wprintKeyName buffer sizes   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/090f13677f0c1d59852317b450
     9239949a10c0cf
+  * fix(cve): CVE-2026-121401 (medium) - [core,gateway] reject
+    PKT_TYPE_EXTENDED_AUTH_MSG   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/58ff731503d4bdebcb63b1384e
+    888a651a0b4101
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
