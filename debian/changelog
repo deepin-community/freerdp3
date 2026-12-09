@@ -214,6 +214,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     PolygonCB async updates   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/d0bf57c721b28c50d698cd5ffe
     bea46fe86f6507
+  * fix(cve): CVE-2026-109678 (high) - [emu,scard] reject NULL reader
+    names   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/6e996db415530e3679e77fa51d
+    1b0fe14720d60f,https://github.com/FreeRDP/FreeRDP/commit/fe1c692614e
+    2ac9ab292bfb8587078fb50dac733
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
