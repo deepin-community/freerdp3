@@ -3,6 +3,146 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-73241 (high) - [core,rdstls] tighten state and
+    bounds checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b05a9510787c83c87ffc5fa8d7
+    cc9f06ed971695
+  * fix(cve): CVE-2026-55193 (high) - [core,gateway] rpc header max
+    fragment size checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a863ef1cf1cdabf9019280e565
+    8f806e73bb50e8,https://github.com/FreeRDP/FreeRDP/commit/e4d8b856aa4
+    d868c30ffbfa3ff430781197a0bfc
+  * fix(cve): CVE-2026-121954 (high) - [codec,planar] keep context
+    consistent   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7a37a64a6bbceeb1b48f519d76
+    ca60cf845eadfd,https://github.com/FreeRDP/FreeRDP/commit/7cfac6e67c7
+    194f7fe702e853e83c969fbd34971,https://github.com/FreeRDP/FreeRDP/com
+    mit/457ba1ee8b752387e3884992a0b4e4cac133a493
+  * fix(cve): CVE-2026-109942 (high) - [core,gateway] fix missing NULL
+    check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2a67d1399a467bbf45e4df0448
+    cb36aa417904fb
+  * fix(cve): CVE-2026-109938 (high) - Geometry checks (#13407)
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7e0a52a12449fc8a6ca1b108c2
+    2ffec47cbeba28
+  * fix(cve): CVE-2026-121950 (high) - [gdi,gfx] improve input
+    validation and return checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7e87f528f533e3c0f3d94fdb93
+    a2a8cf6f6b53f6
+  * fix(cve): CVE-2026-109245 (high) - [utils,http] enable host
+    verification   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9c033d058d2a913bfe6df48227
+    a2b4d5fc747993
+  * fix(cve): CVE-2026-91956 (high) - [channel,urbdrc] check
+    func_get_ep_desc for validity   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/5372255a1dd2184b5ffebb934f
+    ab974cea328dda
+  * fix(cve): CVE-2026-91960 (high) - [winpr,utils] abort
+    Stream_Capacity checks early   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a8469450fe2828f211cad60a23
+    ee23fefb6e8e00
+  * fix(cve): CVE-2026-67299 (high) - [core,message] fix
+    update_message_WindowIcon   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/172edbddd24f33033b9eafae6e
+    a1fff0641a24f4
+  * fix(cve): CVE-2026-121407 (high) - [channels,remdesk] harden server
+    side packet reading   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f1e1359116abca2350e2b27a58
+    39400cdc793512,https://github.com/FreeRDP/FreeRDP/commit/018a261db7c
+    75c2a2881eb377458744b0b8dfbc7
+  * fix(cve): CVE-2026-68580 (high) - [channels,audin] limit
+    FramesPerPacket   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3bf07d4470bbe42faf4ef8197c
+    8fe1b6b759b00f
+  * fix(cve): CVE-2026-55191 (high) - [codec,h264] fix buffer bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/97f40b9e766af375f4e41ac6a3
+    f4397d708d249c
+  * fix(cve): CVE-2026-63633 (high) - [codec,dsp] fix opus buffer checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0ed1f95d36913581cf31124f94
+    eb5843d4263eae
+  * fix(cve): CVE-2026-91951 (high) - [channel,urbdrc] add missing check
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/8f5ac5711fa51c1f7d51b52e1f
+    8017bff866778f
+  * fix(cve): CVE-2026-110830 (high) - [channels,serial] abort create
+    request if already open   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/4f7d3fe139763dc344423a2579
+    92262725f7af3f,https://github.com/FreeRDP/FreeRDP/commit/b9cc0377514
+    e27c480997015095104e952425005
+  * fix(cve): CVE-2026-114045 (high) - [channels,rdpsnd] harden
+    rdpsnd_server_select_format   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/856225002e20b4de59c6bc535a
+    d2343ef1dd3694
+  * fix(cve): CVE-2026-111377 (high) - [channels] abort channel data
+    read   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2362eb9885a2ad6119911aaf53
+    9e8bb773ad6f14.patch
+  * fix(cve): CVE-2026-111880 (high) - [winpr,sspi] fix
+    ntlm_computeMicValue input validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52ffa3ca8cbdabaef6d1224de7
+    7dd18b604fd1f3
+  * fix(cve): CVE-2026-121409 (high) - [core,tpdu] abort
+    tpdu_write_header if too large   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/bcb2c5a22aef1ec67acf8203e8
+    4e78f3513751eb
+  * fix(cve): CVE-2026-137455 (high) - [server,proxy] return error
+    instead of assert   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/597511b2430c43cef3725dacf5
+    f7174eef217d4d
+  * fix(cve): CVE-2026-121386 (high) - [winpr,utils] fix jpeg error
+    handling   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e80210351f6092ca4ced67a2b1
+    d064b230605df9
+  * fix(cve): CVE-2026-121958 (high) - [channels,rdpgfx] fix surface id
+    extraction   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/72371ab77df404bc4c91881d7f
+    f167a1f4ab1f6b
+  * fix(cve): CVE-2026-91947 (high) - [core,server] lock dynamic channel
+    list while parsing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a41558a3da0d59da3787e792c0
+    28e8953324e71a
+  * fix(cve): CVE-2026-121395 (high) - [codec,rfx] abort on
+    rfx_differential_decode out of range   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c8ee3c65bf82d9e0a0ded573b2
+    fbbb69c1b41dec
+  * fix(cve): CVE-2026-121398 (high) - [server,proxy] remove plugin data
+    from module; lock drdynvc tracker during data update; reset stream
+    size after use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/836eaeaedc9c7b7bee32c16332
+    b481aa9a72da95,https://github.com/FreeRDP/FreeRDP/commit/0a97cd76cd4
+    6dd1b4fc7e06f51f66f51ec98f8db,https://github.com/FreeRDP/FreeRDP/com
+    mit/4437f976a34035d4ef25b73f98158c4cd509521e
+  * fix(cve): CVE-2026-121388 (high) - [channels,drdynvc] incrementally
+    allocate stream   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/843107ada4525c8174f8327fff
+    c5d137dfe824dc
+  * fix(cve): CVE-2026-67297 (high) - [gateway,http] enforce
+    RESPONSE_SIZE_LIMIT for chunked data   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/494721493799ec62bb3f8a02d8
+    13c66b3f7a298c.patch
+  * fix(cve): CVE-2026-121964 (high) - [core,gateway] ensure remaining
+    capacity   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3505197c2986c0a699ed4b4762
+    6cfaeab4ebadd3
+  * fix(cve): CVE-2026-111881 (high) - [winpr,utils] harden
+    winpr_bitmap_write_buffer   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/53b98fe0a1c56cef896001d6af
+    6b2e7fcd94214f
+  * fix(cve): CVE-2026-111378 (high) - [core,transport] tighten
+    parse_nla_mode_pdu   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/339286fee258929a11c0153821
+    bd6fa7b188c12f
+  * fix(cve): CVE-2026-121957 (high) - [gdi,gfx] do not touch the GDI
+    codecs from GFX   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/62b9f4c36597247927774b3d5b
+    4d67467e6b7e6f
+  * fix(cve): CVE-2026-121400 (high) - [core,gateway] wait for read in
+    rdg_process_control_packet   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/71fcd7a75351eaf229a271b57e
+    5829bcb13dcb8f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
