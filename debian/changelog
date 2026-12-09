@@ -4,6 +4,10 @@ freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
     capacity is large enough   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/1e437b63fb44d154f3fec830c8
     a4f6991036c387
+  * fix(cve): CVE-2026-57156 (high) - [core,orders] fix inverted
+    overflow guard in update_read_delta_points   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/487f35daccb36a6224e530dcd8
+    fa60850825f823
 
  -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 14:34:59 +0800
 
