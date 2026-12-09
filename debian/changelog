@@ -30,6 +30,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     validation and return checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/7e87f528f533e3c0f3d94fdb93
     a2a8cf6f6b53f6
+  * fix(cve): CVE-2026-109245 (high) - [utils,http] enable host
+    verification   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9c033d058d2a913bfe6df48227
+    a2b4d5fc747993
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
