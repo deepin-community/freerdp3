@@ -100,6 +100,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     extraction   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/72371ab77df404bc4c91881d7f
     f167a1f4ab1f6b
+  * fix(cve): CVE-2026-91947 (high) - [core,server] lock dynamic channel
+    list while parsing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a41558a3da0d59da3787e792c0
+    28e8953324e71a
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
