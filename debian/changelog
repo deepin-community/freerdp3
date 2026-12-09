@@ -1,3 +1,12 @@
+freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-121962 (high) - [core,transport] ensure remaining
+    capacity is large enough   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/1e437b63fb44d154f3fec830c8
+    a4f6991036c387
+
+ -- deepin-ci-robot <packages@deepin.org>  Wed, 09 Dec 2026 14:34:59 +0800
+
 freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
