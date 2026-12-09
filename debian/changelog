@@ -235,6 +235,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     reading less memory exhausting   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/fd769f89f7ad6f3d91e748bd5c
     e1818440d9d611
+  * fix(cve): CVE-2026-91954 (high) - [codec,nsc] add missing NULL check
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/5c12d4eff64f9cba9e7710341b
+    712cf426d399c3
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
