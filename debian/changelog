@@ -51,6 +51,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/f1e1359116abca2350e2b27a58
     39400cdc793512,https://github.com/FreeRDP/FreeRDP/commit/018a261db7c
     75c2a2881eb377458744b0b8dfbc7
+  * fix(cve): CVE-2026-68580 (high) - [channels,audin] limit
+    FramesPerPacket   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3bf07d4470bbe42faf4ef8197c
+    8fe1b6b759b00f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
