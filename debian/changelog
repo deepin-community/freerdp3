@@ -249,6 +249,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     improve error checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/17b39eb7a63c3ad6b8cbde91f8
     f58a936bdcc7dd
+  * fix(cve): CVE-2026-67298 (high) - [channels,rail] ensure valid
+    packet when reading header   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b0deb3293b6d3d7506c29336ba
+    14e3a2421c6210
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
