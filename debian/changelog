@@ -88,6 +88,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     tpdu_write_header if too large   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/bcb2c5a22aef1ec67acf8203e8
     4e78f3513751eb
+  * fix(cve): CVE-2026-137455 (high) - [server,proxy] return error
+    instead of assert   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/597511b2430c43cef3725dacf5
+    f7174eef217d4d
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
