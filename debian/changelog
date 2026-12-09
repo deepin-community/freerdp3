@@ -131,6 +131,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     winpr_bitmap_write_buffer   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/53b98fe0a1c56cef896001d6af
     6b2e7fcd94214f
+  * fix(cve): CVE-2026-111378 (high) - [core,transport] tighten
+    parse_nla_mode_pdu   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/339286fee258929a11c0153821
+    bd6fa7b188c12f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
