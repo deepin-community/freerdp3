@@ -108,6 +108,13 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     rfx_differential_decode out of range   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/c8ee3c65bf82d9e0a0ded573b2
     fbbb69c1b41dec
+  * fix(cve): CVE-2026-121398 (high) - [server,proxy] remove plugin data
+    from module; lock drdynvc tracker during data update; reset stream
+    size after use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/836eaeaedc9c7b7bee32c16332
+    b481aa9a72da95,https://github.com/FreeRDP/FreeRDP/commit/0a97cd76cd4
+    6dd1b4fc7e06f51f66f51ec98f8db,https://github.com/FreeRDP/FreeRDP/com
+    mit/4437f976a34035d4ef25b73f98158c4cd509521e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
