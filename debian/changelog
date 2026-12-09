@@ -245,6 +245,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     8bd260842a7163,https://github.com/FreeRDP/FreeRDP/commit/48142fee351
     8129d4a520333acaf4331de2091fc,https://github.com/FreeRDP/FreeRDP/com
     mit/457ba1ee8b752387e3884992a0b4e4cac133a493
+  * fix(cve): CVE-2026-137462 (high) - [winpr,utils] fix png saving,
+    improve error checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/17b39eb7a63c3ad6b8cbde91f8
+    f58a936bdcc7dd
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
