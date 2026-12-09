@@ -84,6 +84,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     ntlm_computeMicValue input validation   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/52ffa3ca8cbdabaef6d1224de7
     7dd18b604fd1f3
+  * fix(cve): CVE-2026-121409 (high) - [core,tpdu] abort
+    tpdu_write_header if too large   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/bcb2c5a22aef1ec67acf8203e8
+    4e78f3513751eb
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
