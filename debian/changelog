@@ -135,6 +135,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     parse_nla_mode_pdu   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/339286fee258929a11c0153821
     bd6fa7b188c12f
+  * fix(cve): CVE-2026-121957 (high) - [gdi,gfx] do not touch the GDI
+    codecs from GFX   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/62b9f4c36597247927774b3d5b
+    4d67467e6b7e6f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
