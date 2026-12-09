@@ -115,6 +115,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     b481aa9a72da95,https://github.com/FreeRDP/FreeRDP/commit/0a97cd76cd4
     6dd1b4fc7e06f51f66f51ec98f8db,https://github.com/FreeRDP/FreeRDP/com
     mit/4437f976a34035d4ef25b73f98158c4cd509521e
+  * fix(cve): CVE-2026-121388 (high) - [channels,drdynvc] incrementally
+    allocate stream   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/843107ada4525c8174f8327fff
+    c5d137dfe824dc
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
