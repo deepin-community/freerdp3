@@ -16,6 +16,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/66d19743aa6c7afa6a22af5051
     bcc3dc4983ef63,https://github.com/FreeRDP/FreeRDP/commit/d2195f71860
     7c289e4346e9f95c2d7d3a4f39455
+  * fix(cve): CVE-2026-55564 (medium) - [cache,glyph] tighten bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c29324750e3cbcba8761f147b7
+    a5235cc686930f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
