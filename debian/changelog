@@ -15,6 +15,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     to websocket_reply_close   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/cddbcdbbf9506de1e2240e6d7d
     791b478a44571d
+  * fix(cve): CVE-2026-109254 (medium) - [channels,rdpsnd] lock rdpsnd
+    thread during processing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/6ffdc0e7bd1b7dbc6f9beafc13
+    70312ea5abdb4f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
