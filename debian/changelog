@@ -3,6 +3,24 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-145084 (medium) - [channels,location] fix cast of
+    wrong pointer   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/44949507d20e8a9616829b5694
+    30d819bdfc2607
+  * fix(cve): CVE-2026-121408 (medium) - [channels,urbdrc] fix deadlock
+    between hotplug and channel close   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f3403d9b324b7f4ed537553518
+    01d785ee15d008,https://github.com/FreeRDP/FreeRDP/commit/faf53ac33ba
+    6499987b736d764302ccb72676211
+  * fix(cve): CVE-2026-125394 (medium) - [cache] restore brush after
+    cache use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/ffc6b976e3589b768e8e279bc6
+    1dfb7b5896e832
+  * fix(cve): CVE-2026-109256 (medium) - [winpr,utils] abort PNG write
+    on size wrap or realloc failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/775bf579ae3787b6930b403b6d
+    d9a1e8532b12c3,https://github.com/FreeRDP/FreeRDP/commit/790095f6c2f
+    bc95308759aa9fbfdb78b50629a5b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
