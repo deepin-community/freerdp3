@@ -7,6 +7,12 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     abort early   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/52f1c8727ad1c1ea62fe2fd2a6
     a4dbbf1b5e6827
+  * fix(cve): CVE-2026-109243 (medium) - [cryto,pem] set file permission
+    for PEM   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/eef666a273b308bccd315adbe5
+    12ed6a5c14ae1d,
+    https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-q9p9-
+    j22r-577p
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
