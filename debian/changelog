@@ -4,6 +4,10 @@ freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
     validity checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/3a3c1303e36348c1f5dfb66c4b
     c7c35099401a81
+  * fix(cve): CVE-2026-109950 (medium) - [core,gateway] truncate message
+    length to actual   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/17d491ada8730ffb60257da231
+    414ec525746abe
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 10 Dec 2026 18:35:56 +0800
 
