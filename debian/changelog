@@ -38,6 +38,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     untested win32 only path   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/f6ec3fef140b26ce3ef4a3cf5e
     b266129199a155
+  * fix(cve): CVE-2026-91957 (low) - [channels,smartcard] prevent
+    duplicate cleanup   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/6987e5ea81adc245b385a070c8
+    155bc3d5178665
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
