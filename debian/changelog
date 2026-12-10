@@ -7,6 +7,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     wrong pointer   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/44949507d20e8a9616829b5694
     30d819bdfc2607
+  * fix(cve): CVE-2026-121408 (medium) - [channels,urbdrc] fix deadlock
+    between hotplug and channel close   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f3403d9b324b7f4ed537553518
+    01d785ee15d008,https://github.com/FreeRDP/FreeRDP/commit/faf53ac33ba
+    6499987b736d764302ccb72676211
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
