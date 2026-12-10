@@ -69,6 +69,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     input validation   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/311bcbad1fb0b9432477f037cb
     7987262612b0cc
+  * fix(cve): CVE-2026-109953 (medium) - [core,info] skip user
+    credentials   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0ebcb50e98c49f1c561dde4c2
+    13c13011c0618c,https://github.com/FreeRDP/FreeRDP/commit/5203b1a907e
+    02bf0bfd20f1452f8751fd1f52c2e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
