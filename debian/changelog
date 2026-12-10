@@ -3,6 +3,22 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-121390 (medium) - [core,gateway] abort
+    arm_fill_rdstls early   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/aaa35b2eeca184fbb7653763a1
+    d18b5e6e8ac01d
+  * fix(cve): CVE-2026-121391 (medium) - [channels,parallel] abort
+    duplicate create request   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/940c90e991cd8f2ebd8b570bee
+    82b7067787487a
+  * fix(cve): CVE-2026-111373 (medium) - [core,gateway] never pass NULL
+    to websocket_reply_close   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cddbcdbbf9506de1e2240e6d7d
+    791b478a44571d
+  * fix(cve): CVE-2026-109254 (medium) - [channels,rdpsnd] lock rdpsnd
+    thread during processing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/6ffdc0e7bd1b7dbc6f9beafc13
+    70312ea5abdb4f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
