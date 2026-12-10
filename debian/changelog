@@ -61,6 +61,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     integer underflow   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/e2969bef1bdc3f49aeec3d8aa7
     ea7f6262088819
+  * fix(cve): CVE-2026-121410 (medium) - [channels,rdpgfx] reject wire
+    to surface 2 PDU   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d677ade5dc8a503c659c56da2b
+    48ced24f86ff85
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
