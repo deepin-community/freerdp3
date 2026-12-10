@@ -50,6 +50,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     LinkedList::current reset   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/247c0379a17f9a8a2e742c9295
     17397dd1989dbf
+  * fix(cve): CVE-2026-109241 (low) - [channels,video] abort early on
+    invalid geometry   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/aca4f60407a2e4dc3725a0ab3a
+    f3d319237cf738
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
