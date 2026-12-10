@@ -16,6 +16,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     cache use   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/ffc6b976e3589b768e8e279bc6
     1dfb7b5896e832
+  * fix(cve): CVE-2026-109256 (medium) - [winpr,utils] abort PNG write
+    on size wrap or realloc failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/775bf579ae3787b6930b403b6d
+    d9a1e8532b12c3,https://github.com/FreeRDP/FreeRDP/commit/790095f6c2f
+    bc95308759aa9fbfdb78b50629a5b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
