@@ -44,6 +44,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     bytes for WCHAR strings   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/24378b499578817274f6bfde70
     4620be52a4c0f5
+  * fix(cve): CVE-2026-109244 (medium) - [winpr,tools] set umask in
+    makecert   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/456a17e0657d981cc78948515c
+    b26b50ed80676f
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
