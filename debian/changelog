@@ -47,6 +47,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     improve error checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/17b39eb7a63c3ad6b8cbde91f8
     f58a936bdcc7dd
+  * fix(cve): CVE-2026-137461 (medium) - fix stale signature pointer in
+    v1 cert writer   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/de80583f9624360c2bf72cd655
+    707f42a62c8774
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
