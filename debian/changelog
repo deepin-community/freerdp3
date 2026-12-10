@@ -30,6 +30,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     read to actual height   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/d0a481cb74ab57bca24791fe11
     b89464a332d3f1
+  * fix(cve): CVE-2026-121403 (medium) - [channels,drive] set an error
+    if IRP processing fails   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3a0b4c578c000768d09779e6e2
+    97a07997f0244e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
