@@ -3,6 +3,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-57158 (medium) - [codec,planar] fix range check,
+    abort early   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52f1c8727ad1c1ea62fe2fd2a6
+    a4dbbf1b5e6827
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
