@@ -13,6 +13,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     valid for gsm_decode   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/700e6719b3cf6f3128b325fd6d
     ecf5ec8ca2abea
+  * fix(cve): CVE-2026-110831 (medium) - [channels,drive] remove file if
+    seek fails   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2508a5d6eec0105e6d110579e6
+    b6c1227d1c58af,https://github.com/FreeRDP/FreeRDP/commit/b9bfe040e64
+    3a4f052917be29e63c7e93d8ace78
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
