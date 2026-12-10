@@ -48,6 +48,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     makecert   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/456a17e0657d981cc78948515c
     b26b50ed80676f
+  * fix(cve): CVE-2026-121405 (medium) - [channels,serial] cap output
+    buffer on failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d9c02d3428dccc504c4f110e66
+    5b656b25e47a43
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
