@@ -17,6 +17,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     ae2ba2b60bec4b,
     https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-4vh4-
     3pc3-32p7
+  * fix(cve): CVE-2026-111374 (medium) - [channels,rdpecam] validate
+    media type descriptor before use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cf4b69860353e7ccc1b185c49a
+    5dade66b147de3
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
