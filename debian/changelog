@@ -22,6 +22,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     allocate buffer when data is received   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/4d4043acc60471f1bc0109f11e
     1d3239b91d958a
+  * fix(cve): CVE-2026-111380 (unknown) - [channels,audin] fix mac/ios
+    input validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/311bcbad1fb0b9432477f037cb
+    7987262612b0cc
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
