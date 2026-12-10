@@ -3,6 +3,66 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-57158 (medium) - [codec,planar] fix range check,
+    abort early   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52f1c8727ad1c1ea62fe2fd2a6
+    a4dbbf1b5e6827
+  * fix(cve): CVE-2026-109243 (medium) - [cryto,pem] set file permission
+    for PEM   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/eef666a273b308bccd315adbe5
+    12ed6a5c14ae1d,
+    https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-q9p9-
+    j22r-577p
+  * fix(cve): CVE-2026-67303 (medium) - [channels,serial] remove
+    obsolete assertions, clean up code   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/40b55698835e8c2641bf88a614
+    b78853420ce74b,https://github.com/FreeRDP/FreeRDP/commit/7390887ba68
+    af575b5ac63c15a41890da4628955
+  * fix(cve): CVE-2026-109952 (medium) - [core,nego] harden protocol
+    enabled check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7d5b2c7f61e898dd917e829b0e
+    37a5ce50744d15
+  * fix(cve): CVE-2026-91958 (medium) - [client,x11] abort if invalid
+    monitor index was supplied   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/4c26dff2953e21fc5b1441fbbd
+    6b5c113b496a7c.patch
+  * fix(cve): CVE-2026-85090 (medium) - [primitives,yuv444] limit data
+    read to actual height   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0a481cb74ab57bca24791fe11
+    b89464a332d3f1
+  * fix(cve): CVE-2026-121403 (medium) - [channels,drive] set an error
+    if IRP processing fails   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3a0b4c578c000768d09779e6e2
+    97a07997f0244e
+  * fix(cve): CVE-2026-109253 (medium) - [winpr,ndr] add a public NDR
+    encoder/decoder and move rdpear to it   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cf5de03af7aeaa8baedb5d61c4
+    9db805c1ccaad3,https://github.com/FreeRDP/FreeRDP/commit/0b0cb34e48c
+    8001088d7905ec80349f21df3e902
+  * fix(cve): CVE-2026-145027 (medium) - [channels,rdp2tcp] use tear
+    down event   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b0a0e2af328bf5268a6710287f
+    606b2b53a2eb20
+  * fix(cve): CVE-2026-121397 (medium) - [winpr,utils] fix png saving,
+    improve error checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/17b39eb7a63c3ad6b8cbde91f8
+    f58a936bdcc7dd
+  * fix(cve): CVE-2026-137461 (medium) - fix stale signature pointer in
+    v1 cert writer   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/de80583f9624360c2bf72cd655
+    707f42a62c8774
+  * fix(cve): CVE-2026-67306 (medium) - [codec,planar] fix input checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/75a1ec61d444179ea64a4ec083
+    5214cb9c4f7c18
+  * fix(cve): CVE-2026-121406 (medium) - [zgfx] abort on empty
+    decompression output   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/ad47ddb91df6c5629bfa25b67e
+    08275469ae2343
+  * fix(cve): CVE-2026-109680 (medium) - fix buffer shrinking below
+    expected value in freerdp_interruptible_get_line   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f870325e059ade28637da819f4
+    87bf5000fd02c1
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
