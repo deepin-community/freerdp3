@@ -59,6 +59,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     decompression output   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/ad47ddb91df6c5629bfa25b67e
     08275469ae2343
+  * fix(cve): CVE-2026-109680 (medium) - fix buffer shrinking below
+    expected value in freerdp_interruptible_get_line   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f870325e059ade28637da819f4
+    87bf5000fd02c1
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
