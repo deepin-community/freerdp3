@@ -1,3 +1,13 @@
+freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-109248 (medium) - [winpr,clipboard] use
+    winpr_wcsnchr   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d78ff57fbdb900912217fa1281
+    1e19105f2e8558,https://github.com/FreeRDP/FreeRDP/commit/7da3a511d34
+    a29f8072951a6213a4590af6453dc
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 10 Dec 2026 16:38:42 +0800
+
 freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
