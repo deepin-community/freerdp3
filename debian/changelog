@@ -26,6 +26,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     input validation   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/311bcbad1fb0b9432477f037cb
     7987262612b0cc
+  * fix(cve): CVE-2026-110837 (unknown) - [codec,dsp] fix mp3 buffer use
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/1248aa1e4e00dfb84395d76497
+    88035d4de80b4a
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
