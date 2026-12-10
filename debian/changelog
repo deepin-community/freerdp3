@@ -65,6 +65,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     to surface 2 PDU   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/d677ade5dc8a503c659c56da2b
     48ced24f86ff85
+  * fix(cve): CVE-2026-91962 (medium) - [channels,audin] fix mac/ios
+    input validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/311bcbad1fb0b9432477f037cb
+    7987262612b0cc
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
