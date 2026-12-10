@@ -1,3 +1,21 @@
+freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-67302 (medium) - [channels,rdpecam] add data
+    validity checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3a3c1303e36348c1f5dfb66c4b
+    c7c35099401a81
+  * fix(cve): CVE-2026-109950 (medium) - [core,gateway] truncate message
+    length to actual   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/17d491ada8730ffb60257da231
+    414ec525746abe
+  * fix(cve): CVE-2026-57157 (medium) - [channels,rdpecam] fix device
+    added notification parsing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/129447012c2e8906eb5819bfb1
+    718f00f245307b,https://github.com/FreeRDP/FreeRDP/commit/0e601885343
+    9dfe7d610c96ae3603ac1451ad4c4
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 10 Dec 2026 18:35:56 +0800
+
 freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
