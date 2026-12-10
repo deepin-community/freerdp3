@@ -11,6 +11,12 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     ServerFileContentsResponse if out of bounds   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/9ab3574c7526d7dc313b49e407
     6baf1f012afafa
+  * fix(cve): CVE-2026-121399 (medium) - [core,gateway] read data in
+    blocks, reserve as required   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b267c02b978c4c280c08f9ddf8
+    ae2ba2b60bec4b,
+    https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-4vh4-
+    3pc3-32p7
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
