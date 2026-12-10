@@ -34,6 +34,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     if IRP processing fails   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/3a0b4c578c000768d09779e6e2
     97a07997f0244e
+  * fix(cve): CVE-2026-109253 (medium) - [winpr,ndr] add a public NDR
+    encoder/decoder and move rdpear to it   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cf5de03af7aeaa8baedb5d61c4
+    9db805c1ccaad3,https://github.com/FreeRDP/FreeRDP/commit/0b0cb34e48c
+    8001088d7905ec80349f21df3e902
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
