@@ -26,6 +26,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     monitor index was supplied   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/4c26dff2953e21fc5b1441fbbd
     6b5c113b496a7c.patch
+  * fix(cve): CVE-2026-85090 (medium) - [primitives,yuv444] limit data
+    read to actual height   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0a481cb74ab57bca24791fe11
+    b89464a332d3f1
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
