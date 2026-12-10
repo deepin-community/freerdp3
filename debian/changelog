@@ -7,6 +7,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     DynvcTrackerHandleCreateBack error message   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/e4e9ca7d6742e265bd98ad02b6
     d93a197222c0a7
+  * fix(cve): CVE-2026-145090 (medium) - [client,common] abort
+    ServerFileContentsResponse if out of bounds   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9ab3574c7526d7dc313b49e407
+    6baf1f012afafa
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
