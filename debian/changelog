@@ -13,6 +13,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     12ed6a5c14ae1d,
     https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-q9p9-
     j22r-577p
+  * fix(cve): CVE-2026-67303 (medium) - [channels,serial] remove
+    obsolete assertions, clean up code   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/40b55698835e8c2641bf88a614
+    b78853420ce74b,https://github.com/FreeRDP/FreeRDP/commit/7390887ba68
+    af575b5ac63c15a41890da4628955
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
