@@ -39,6 +39,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/cf5de03af7aeaa8baedb5d61c4
     9db805c1ccaad3,https://github.com/FreeRDP/FreeRDP/commit/0b0cb34e48c
     8001088d7905ec80349f21df3e902
+  * fix(cve): CVE-2026-145027 (medium) - [channels,rdp2tcp] use tear
+    down event   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b0a0e2af328bf5268a6710287f
+    606b2b53a2eb20
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
