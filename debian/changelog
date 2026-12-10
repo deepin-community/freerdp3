@@ -3,6 +3,77 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).
   * d/rules: disable RDPEWA channel: it needs libcbor >= 0.10.2 but the
     archive only provides 0.8.0.
+  * fix(cve): CVE-2026-63117 (medium) - [channels,rdpsnd] tighten server
+    side format checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b78fc0b138fe8f08a8b102e193
+    ffb32986f4449a
+  * fix(cve): CVE-2026-145087 (medium) - [channels,rdpecam] fix locking
+    and streaming   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e3b7f7593d354a3f723d04e614
+    eecdd93f90fb69
+  * fix(cve): CVE-2026-109252 (medium) - [channels,rdpear] fix missing
+    NULL check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/66d19743aa6c7afa6a22af5051
+    bcc3dc4983ef63,https://github.com/FreeRDP/FreeRDP/commit/d2195f71860
+    7c289e4346e9f95c2d7d3a4f39455
+  * fix(cve): CVE-2026-55564 (medium) - [cache,glyph] tighten bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c29324750e3cbcba8761f147b7
+    a5235cc686930f
+  * fix(cve): CVE-2026-109940 (medium) - [winpr,ncrypt] fix
+    wprintKeyName buffer sizes   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/090f13677f0c1d59852317b450
+    9239949a10c0cf
+  * fix(cve): CVE-2026-121401 (medium) - [core,gateway] reject
+    PKT_TYPE_EXTENDED_AUTH_MSG   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/58ff731503d4bdebcb63b1384e
+    888a651a0b4101
+  * fix(cve): CVE-2026-109948 (medium) - [utils,scard] use calloc for
+    transmit buffers   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fc1c8fee7f1d7d4fabd28a3b63
+    6ab6a464a24eca
+  * fix(cve): CVE-2026-109945 (medium) - [emu,scard] sync handles
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fc22b88ded858775608a2bbf6c
+    2436bbd17756c4
+  * fix(cve): CVE-2026-55648 (medium) - [codec,color] fix source bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e4ae473da2926724d9b6329778
+    797a3bdea79eb3
+  * fix(cve): CVE-2026-137454 (medium) - [utils,smartcard] ensure even
+    bytes for WCHAR strings   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/24378b499578817274f6bfde70
+    4620be52a4c0f5
+  * fix(cve): CVE-2026-109244 (medium) - [winpr,tools] set umask in
+    makecert   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/456a17e0657d981cc78948515c
+    b26b50ed80676f
+  * fix(cve): CVE-2026-121405 (medium) - [channels,serial] cap output
+    buffer on failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d9c02d3428dccc504c4f110e66
+    5b656b25e47a43
+  * fix(cve): CVE-2026-67295 (medium) - [channels,drive] ensure paths
+    always ends with separator   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/06b5b1d4c608958f378b104c22
+    cfc963ef538c7e,https://github.com/FreeRDP/FreeRDP/commit/edfe54b9dbc
+    142cf8c535a48a5c957bd31d5c982
+  * fix(cve): CVE-2026-109255 (medium) - [core,license] fix possible
+    integer underflow   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e2969bef1bdc3f49aeec3d8aa7
+    ea7f6262088819
+  * fix(cve): CVE-2026-121410 (medium) - [channels,rdpgfx] reject wire
+    to surface 2 PDU   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d677ade5dc8a503c659c56da2b
+    48ced24f86ff85
+  * fix(cve): CVE-2026-91962 (medium) - [channels,audin] fix mac/ios
+    input validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/311bcbad1fb0b9432477f037cb
+    7987262612b0cc
+  * fix(cve): CVE-2026-109953 (medium) - [core,info] skip user
+    credentials   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0ebcb50e98c49f1c561dde4c2
+    13c13011c0618c,https://github.com/FreeRDP/FreeRDP/commit/5203b1a907e
+    02bf0bfd20f1452f8751fd1f52c2e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
