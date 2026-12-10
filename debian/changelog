@@ -54,6 +54,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     invalid geometry   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/aca4f60407a2e4dc3725a0ab3a
     f3d319237cf738
+  * fix(cve): CVE-2026-109240 (low) - [channels,urbdrc] add out of bound
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a64f6f72ab94db0cf0b0c289dd
+    33d85edf325a8b
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
