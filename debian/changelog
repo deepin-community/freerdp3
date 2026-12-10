@@ -9,6 +9,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     740223cce2d22c,https://github.com/FreeRDP/FreeRDP/commit/d87301706a4
     d8be960cd7ff2f831ce6cdd63977f,https://github.com/FreeRDP/FreeRDP/com
     mit/3029a0734b3dfbff1ccfc1220ccc30350c3c3d48
+  * fix(cve): CVE-2026-121387 (medium) - [codec,dsp] check input size is
+    valid for gsm_decode   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/700e6719b3cf6f3128b325fd6d
+    ecf5ec8ca2abea
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
