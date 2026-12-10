@@ -52,6 +52,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     buffer on failure   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/d9c02d3428dccc504c4f110e66
     5b656b25e47a43
+  * fix(cve): CVE-2026-67295 (medium) - [channels,drive] ensure paths
+    always ends with separator   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/06b5b1d4c608958f378b104c22
+    cfc963ef538c7e,https://github.com/FreeRDP/FreeRDP/commit/edfe54b9dbc
+    142cf8c535a48a5c957bd31d5c982
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
