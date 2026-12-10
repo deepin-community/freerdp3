@@ -8,6 +8,11 @@ freerdp3 (3.26.0+dfsg-1deepin2) unstable; urgency=medium
     length to actual   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/17d491ada8730ffb60257da231
     414ec525746abe
+  * fix(cve): CVE-2026-57157 (medium) - [channels,rdpecam] fix device
+    added notification parsing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/129447012c2e8906eb5819bfb1
+    718f00f245307b,https://github.com/FreeRDP/FreeRDP/commit/0e601885343
+    9dfe7d610c96ae3603ac1451ad4c4
 
  -- deepin-ci-robot <packages@deepin.org>  Thu, 10 Dec 2026 18:35:56 +0800
 
