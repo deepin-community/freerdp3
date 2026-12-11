@@ -46,6 +46,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/27014741a8c22a34d3040c559c
     82f4ed82841bef
+  * fix(cve): CVE-2026-109677 (high) - [utils,smartcard] validate cbAtr
+    against rgbAtr size on unpack   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/ececc5cbd0646ef012ca178322
+    e6ef922a11f0c1
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
