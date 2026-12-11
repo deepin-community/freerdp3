@@ -60,6 +60,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/8c026044514b599993abaae082
     4be1a9188bfefc,https://github.com/FreeRDP/FreeRDP/commit/2fbcc2983bf
     25e2d08fdddb5df33b8320ed7d22a
+  * fix(cve): CVE-2026-67300 (high) - [core,message] fix WindowCreate
+    and WindowUpdate async update   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c27d4ebf606c4f2bc6c39c0f09
+    7cc965bf49914e,https://github.com/FreeRDP/FreeRDP/commit/68ee3d6ec93
+    ec88f77727e12cbfbc27d7434880a
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
