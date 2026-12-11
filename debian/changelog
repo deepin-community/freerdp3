@@ -38,6 +38,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     for kerberos   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/0adf5e30d01be84e190a359a7b
     dd37bc51d740cc
+  * fix(cve): CVE-2026-110836 (unknown) - [core,gateway] fix http parser
+    abort condition   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cdf3dfb4db012ed64bcc14ade3
+    f28512b61385fa
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
