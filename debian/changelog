@@ -7,6 +7,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     bound surface offsets   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/6c9366eed30f928f5778b34489
     9037d914d02694
+  * fix(cve): CVE-2026-146594 (medium) - [codec,dsp] fix lame mp3
+    decoding   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/006802a670c789cebcb9b7c0dd
+    8421974f5c425e
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
