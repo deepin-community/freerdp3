@@ -30,6 +30,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     e664e2e243ab2dce1fa7edeb62f46,https://github.com/FreeRDP/FreeRDP/com
     mit/b3689fa1643733fbd360473437e99e127577b02c,https://github.com/Free
     RDP/FreeRDP/commit/b33f250db4c7b1a8a1265c48f9bb147ae224a2e4
+  * fix(cve): CVE-2026-111381 (high) - [cache,persistent] ensure
+    allocation size   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/bb10797ee9687b226af29684fb
+    fb30c53dd73935
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
