@@ -23,6 +23,13 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     stream   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/c722db9ccd67e95579f15ad575
     dbff2ba7b2d820
+  * fix(cve): CVE-2026-137459 (high) - [codec,progressive] fix multiple
+    progressive codec decompression vulnerabilities   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/828f93b93fd4cdcb2209defc3a
+    6d4dde1e3e11c2,https://github.com/FreeRDP/FreeRDP/commit/faeca14d579
+    e664e2e243ab2dce1fa7edeb62f46,https://github.com/FreeRDP/FreeRDP/com
+    mit/b3689fa1643733fbd360473437e99e127577b02c,https://github.com/Free
+    RDP/FreeRDP/commit/b33f250db4c7b1a8a1265c48f9bb147ae224a2e4
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
