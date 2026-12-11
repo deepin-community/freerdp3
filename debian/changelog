@@ -54,6 +54,12 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     index is within bounds   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/31622392c53e051bae7f1a7caa
     8abaf2a73c652a
+  * fix(cve): CVE-2026-111382 (high) - CVE-2026-111382 - [codec,h264]
+    add padding lines to relax bounds checks in YUV decoder functions
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/8c026044514b599993abaae082
+    4be1a9188bfefc,https://github.com/FreeRDP/FreeRDP/commit/2fbcc2983bf
+    25e2d08fdddb5df33b8320ed7d22a
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
