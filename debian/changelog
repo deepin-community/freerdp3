@@ -34,6 +34,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     allocation size   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/bb10797ee9687b226af29684fb
     fb30c53dd73935
+  * fix(cve): CVE-2026-73242 (high) - [winpr,sspi] tighten bounds checks
+    for kerberos   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0adf5e30d01be84e190a359a7b
+    dd37bc51d740cc
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
