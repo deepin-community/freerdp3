@@ -11,6 +11,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     decoding   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/006802a670c789cebcb9b7c0dd
     8421974f5c425e
+  * fix(cve): CVE-2026-146593 (low) - [utils,smartcard] return early on
+    SCardTransmit error   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a4acb8abe00ebae3cb82d17595
+    1dcac459b17047
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
