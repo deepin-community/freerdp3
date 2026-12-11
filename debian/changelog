@@ -15,6 +15,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     SCardTransmit error   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a4acb8abe00ebae3cb82d17595
     1dcac459b17047
+  * fix(cve): CVE-2026-109949 (high) - [emu,scard] move pin counters to
+    SmartcardEmulationContext   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/5c868b834102f89d559558828c
+    4b3bce3ee78007
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
