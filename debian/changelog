@@ -19,6 +19,10 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     SmartcardEmulationContext   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/5c868b834102f89d559558828c
     4b3bce3ee78007
+  * fix(cve): CVE-2026-121951 (high) - [core,input] always check the
+    stream   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c722db9ccd67e95579f15ad575
+    dbff2ba7b2d820
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
