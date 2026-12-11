@@ -65,6 +65,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/c27d4ebf606c4f2bc6c39c0f09
     7cc965bf49914e,https://github.com/FreeRDP/FreeRDP/commit/68ee3d6ec93
     ec88f77727e12cbfbc27d7434880a
+  * fix(cve): CVE-2026-55827 (high) - [core,orders] add codecID checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7bbb52a193deed5943a041c985
+    9db7ee036044a4,https://github.com/FreeRDP/FreeRDP/commit/3c4ae49f38a
+    a0ea9b073025eb468131375e518ff
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
