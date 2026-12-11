@@ -70,6 +70,11 @@ freerdp3 (3.26.0+dfsg-1deepin1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/7bbb52a193deed5943a041c985
     9db7ee036044a4,https://github.com/FreeRDP/FreeRDP/commit/3c4ae49f38a
     a0ea9b073025eb468131375e518ff
+  * fix(cve): CVE-2026-109250 (high) - [winpr,ncrypt] fix geometry
+    checks to work with multiple keys on one smartcard   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7e0a52a12449fc8a6ca1b108c2
+    2ffec47cbeba28,https://github.com/FreeRDP/FreeRDP/commit/6867dcd89ed
+    86f7eb898cb7ce2f4a3d682596fed
 
  -- tunaichao <tunaichao@uniontech.com>  Fri, 11 Sep 2026 14:39:11 +0800
 
